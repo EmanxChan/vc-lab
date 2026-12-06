@@ -1,7 +1,7 @@
 ---
 term: Management fee
 related: management-company-manco, committed-capital, 2-and-20, contributed-capital-paid-in, carried-interest-carry
-sources: Institutional Limited Partners Association — principles | https://ilpa.org/industry-guidance/principles-best-practices/
+sources: Institutional Limited Partners Association — principles | https://ilpa.org/industry-guidance/principles-best-practices/ilpa-principles/
 ---
 
 ## Why it matters

@@ -1,7 +1,7 @@
 ---
 term: European waterfall (whole-of-fund)
 related: american-waterfall-deal-by-deal, distribution-waterfall, clawback, the-same-fund-both-ways, carried-interest-carry
-sources: Institutional Limited Partners Association — principles | https://ilpa.org/industry-guidance/principles-best-practices/
+sources: Institutional Limited Partners Association — principles | https://ilpa.org/industry-guidance/principles-best-practices/ilpa-principles/
 ---
 
 ## Why it matters
