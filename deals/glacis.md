@@ -84,8 +84,13 @@ registry. Not yet in effect — it starts on a commencement certificate signed b
 Braidwood: "We built it for everyone to use, our competitors included." The spec is at OVERT 1.1,
 published June 2026.
 
-**Lloyd's Lab.** Glacis was selected as one of ten companies in the latest Lloyd's Lab accelerator
-cohort — insurance-side validation of one of the four buyers named in section 4.
+**Lloyd's Lab — now sourced.** The August note recorded this on the company's own telling. Lloyd's
+of London's own press release of 2026-09-15 names Glacis Technologies as one of ten companies
+selected for **Cohort 17** of the Lloyd's Lab Accelerator, under the experimental innovation theme,
+from fifteen that pitched on 10 September. Lloyd's programme calendar gives the cohort's dates as
+28 September (start) and **9 December 2026 (demo day)**, so the ten-week programme with the market
+has now finished. Insurance-side validation of one of the four buyers named in section 4, and the
+closest thing to independent third-party validation in this file.
 
 Two open items from this check:
 
@@ -102,7 +107,7 @@ $6.8M seed led by Lightspeed Faction in July 2026. Any search for Glacis funding
 
 Sources: [Utah MOU release](https://www.prnewswire.com/news-releases/glacis-announces-utah-agreement-to-require-verifiable-ai-receipts-for-designated-sandbox-systems-302898065.html)
 · [OVERT stewardship release](https://www.prnewswire.com/news-releases/glacis-to-place-overt-its-open-standard-for-verifying-ai-safeguards-under-chai-and-aigovops-foundation-stewardship-302884276.html)
-· [glacis.io/about](https://www.glacis.io/about) · [unite.ai on the Utah requirement](https://www.unite.ai/utah-ai-office-requires-signed-receipts-for-designated-sandbox-systems/)
+· [Lloyd's Cohort 17 press release](https://www.lloyds.com/insights/media-centre/press-releases/lloyds-lab-unveils-cohort-17-following-pitch-day-in-london) · [Lloyd's Lab Accelerator programme dates](https://www.lloyds.com/insights/lloyds-lab/programmes-and-initiatives/lloyds-lab-accelerator) · [glacis.io/about](https://www.glacis.io/about) · [unite.ai on the Utah requirement](https://www.unite.ai/utah-ai-office-requires-signed-receipts-for-designated-sandbox-systems/)
 
 
 ## 5. Thesis fit
